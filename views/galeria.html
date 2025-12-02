@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - LitumStudio | Proyectos Web y Apps</title>
+    <meta name="description" content="Portfolio de LitumStudio: proyectos de desarrollo web, apps móviles y soluciones digitales con Node.js, React y tecnologías modernas.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1><span class="logo-icon">⚡</span> LitumStudio <span class="logo-subtitle">Web, Apps & Digital Solutions</span></h1>
+                </div>
+                
+                <!-- Botón hamburguesa -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="galeria.html" class="nav-link active">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="presupuesto.html" class="nav-link">Presupuesto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contacto.html" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero -->
+       <section id="hero" class="portfolio-hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">🚀 Portfolio</div>
+                    <h1>Proyectos Destacados</h1>
+                    <p class="hero-subtitle">Casos de estudio reales desarrollados con Node.js y tecnologías modernas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Portfolio -->
+        <section id="portfolio" class="portfolio-section">
+            <div class="container">
+                <!-- Filtros de tecnología -->
+                <div class="portfolio-filters">
+                    <button class="filter-btn active" data-filter="all">Todos</button>
+                    <button class="filter-btn" data-filter="api">APIs REST</button>
+                    <button class="filter-btn" data-filter="fullstack">Full Stack</button>
+                    <button class="filter-btn" data-filter="webapp">Web Apps</button>
+                </div>
+
+                <!-- Grid del portfolio -->
+                <div class="portfolio-grid" id="portfolio-grid">
+                    <!-- Proyecto 1: API E-commerce -->
+                    <div class="portfolio-item featured" data-category="api">
+                        <div class="project-image">
+                            <div class="project-mockup api-mockup">
+                                <div class="code-preview">
+                                    <div class="code-line">app.post('/api/products', async (req, res) => {</div>
+                                    <div class="code-line">  const product = new Product(req.body);</div>
+                                    <div class="code-line">  await product.save();</div>
+                                    <div class="code-line">  res.status(201).json(product);</div>
+                                    <div class="code-line">});</div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">API REST</div>
+                            <h3>API E-commerce Escalable</h3>
+                            <p>API completa para plataforma de e-commerce con autenticación JWT, procesamiento de pagos y gestión de inventario en tiempo real.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JWT</span>
+                                <span class="tech-tag">Stripe</span>
+                            </div>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">99.9%</span>
+                                    <span class="metric-label">Uptime</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">50ms</span>
+                                    <span class="metric-label">Response</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">10K+</span>
+                                    <span class="metric-label">Requests/day</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-view" onclick="openModal('modal-ecommerce')">
+                                    <i class="fas fa-code"></i> Ver código
+                                </button>
+                                <button class="btn-demo">
+                                    <i class="fas fa-play"></i> Demo
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 2: Task Manager Full Stack -->
+                    <div class="portfolio-item" data-category="fullstack">
+                        <div class="project-image">
+                            <div class="project-mockup webapp-mockup">
+                                <div class="mockup-header">
+                                    <div class="mockup-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                    <div class="mockup-title">TaskFlow Pro</div>
+                                </div>
+                                <div class="mockup-content">
+                                    <div class="task-board">
+                                        <div class="task-column">
+                                            <div class="task-header">To Do</div>
+                                            <div class="task-card">Desarrollo API</div>
+                                            <div class="task-card">Testing</div>
+                                        </div>
+                                        <div class="task-column">
+                                            <div class="task-header">In Progress</div>
+                                            <div class="task-card active">Frontend React</div>
+                                        </div>
+                                        <div class="task-column">
+                                            <div class="task-header">Done</div>
+                                            <div class="task-card done">Database Design</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Full Stack</div>
+                            <h3>TaskFlow Pro</h3>
+                            <p>Aplicación completa de gestión de proyectos con colaboración en tiempo real, notificaciones push y análisis de productividad.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Socket.io</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                                <span class="tech-tag">Redis</span>
+                            </div>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">500+</span>
+                                    <span class="metric-label">Usuarios</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">Real-time</span>
+                                    <span class="metric-label">Colaboración</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-view" onclick="openModal('modal-taskflow')">
+                                    <i class="fas fa-external-link-alt"></i> Ver proyecto
+                                </button>
+                                <button class="btn-demo">
+                                    <i class="fab fa-github"></i> GitHub
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 3: Sistema de Autenticación -->
+                    <div class="portfolio-item" data-category="api">
+                        <div class="project-image">
+                            <div class="project-mockup security-mockup">
+                                <div class="security-visual">
+                                    <div class="auth-flow">
+                                        <div class="auth-step active">
+                                            <i class="fas fa-user"></i>
+                                            <span>Login</span>
+                                        </div>
+                                        <div class="auth-arrow">→</div>
+                                        <div class="auth-step">
+                                            <i class="fas fa-shield-alt"></i>
+                                            <span>JWT</span>
+                                        </div>
+                                        <div class="auth-arrow">→</div>
+                                        <div class="auth-step">
+                                            <i class="fas fa-check"></i>
+                                            <span>Access</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Microservicio</div>
+                            <h3>Auth Service Pro</h3>
+                            <p>Microservicio de autenticación y autorización con múltiples estrategias, 2FA, rate limiting y logs de seguridad avanzados.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Passport.js</span>
+                                <span class="tech-tag">Redis</span>
+                                <span class="tech-tag">Docker</span>
+                                <span class="tech-tag">Winston</span>
+                            </div>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">OAuth2</span>
+                                    <span class="metric-label">Compatible</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">2FA</span>
+                                    <span class="metric-label">Seguridad</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-view" onclick="openModal('modal-auth')">
+                                    <i class="fas fa-shield-alt"></i> Detalles
+                                </button>
+                                <button class="btn-demo">
+                                    <i class="fas fa-book"></i> Docs
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 4: Dashboard Analytics -->
+                    <div class="portfolio-item" data-category="webapp">
+                        <div class="project-image">
+                            <div class="project-mockup dashboard-mockup">
+                                <div class="dashboard-header">
+                                    <h4>Analytics Dashboard</h4>
+                                    <div class="dashboard-metrics">
+                                        <div class="mini-metric">
+                                            <span class="metric-value">24.5K</span>
+                                            <span class="metric-trend up">↑ 12%</span>
+                                        </div>
+                                        <div class="mini-metric">
+                                            <span class="metric-value">1.8M</span>
+                                            <span class="metric-trend up">↑ 8%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="dashboard-chart">
+                                    <div class="chart-bars">
+                                        <div class="bar" style="height: 60%"></div>
+                                        <div class="bar" style="height: 80%"></div>
+                                        <div class="bar" style="height: 45%"></div>
+                                        <div class="bar" style="height: 90%"></div>
+                                        <div class="bar" style="height: 70%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="project-info">
+                            <div class="project-category">Web App</div>
+                            <h3>Analytics Dashboard</h3>
+                            <p>Dashboard interactivo para análisis de datos con gráficos en tiempo real, exportación de reportes y alertas personalizadas.</p>
+                            <div class="tech-stack">
+                                <span class="tech-tag">Vue.js</span>
+                                <span class="tech-tag">D3.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">InfluxDB</span>
+                                <span class="tech-tag">WebSocket</span>
+                            </div>
+                            <div class="project-metrics">
+                                <div class="metric">
+                                    <span class="metric-value">1M+</span>
+                                    <span class="metric-label">Data points</span>
+                                </div>
+                                <div class="metric">
+                                    <span class="metric-value">&lt;100ms</span>
+                                    <span class="metric-label">Query time</span>
+                                </div>
+                            </div>
+                            <div class="project-links">
+                                <button class="btn-view" onclick="openModal('modal-analytics')">
+                                    <i class="fas fa-chart-line"></i> Ver demo
+                                </button>
+                                <button class="btn-demo">
+                                    <i class="fas fa-download"></i> Case Study
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 5 -->
+                    <div class="gallery-item" data-category="ecommerce">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=400&h=250&fit=crop&crop=center" alt="Proyecto 5 - Marketplace">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>Marketplace</h3>
+                                <p>Plataforma de venta entre particulares</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal5')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Proyecto 6 -->
+                    <div class="gallery-item" data-category="app">
+                        <div class="gallery-image">
+                            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=400&h=250&fit=crop&crop=center" alt="Proyecto 6 - Dashboard">
+                        </div>
+                        <div class="gallery-overlay">
+                            <div class="gallery-content">
+                                <h3>App de Delivery</h3>
+                                <p>Aplicación para pedidos de comida a domicilio</p>
+                                <div class="gallery-buttons">
+                                    <button class="btn-view" onclick="openModal('modal6')">
+                                        <i class="fas fa-eye"></i> Ver
+                                    </button>
+                                    <button class="btn-link">
+                                        <i class="fas fa-external-link-alt"></i> Visitar
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Modales para vista detallada -->
+    <div id="modal1" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal1')">&times;</span>
+            <h3>Sitio Web Corporativo</h3>
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=300&fit=crop&crop=center" alt="Proyecto 1 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Sitio web moderno y responsivo desarrollado para una empresa de consultoría. Incluye secciones de servicios, equipo, blog corporativo y formulario de contacto.</p>
+            <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, PHP</p>
+            <p><strong>Duración:</strong> 3 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal2" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal2')">&times;</span>
+            <h3>Tienda Online</h3>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=600&h=300&fit=crop&crop=center" alt="Proyecto 2 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>E-commerce completo con carrito de compras, sistema de pagos y gestión de inventario para productos artesanales.</p>
+            <p><strong>Tecnologías:</strong> WordPress, WooCommerce, MySQL</p>
+            <p><strong>Duración:</strong> 4 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal3" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal3')">&times;</span>
+            <h3>App Móvil</h3>
+            <img src="https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=300&fit=crop&crop=center" alt="Proyecto 3 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Aplicación web progresiva para gestión de tareas con sincronización en tiempo real y notificaciones push.</p>
+            <p><strong>Tecnologías:</strong> React, Node.js, MySQL</p>
+            <p><strong>Duración:</strong> 6 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal4" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal4')">&times;</span>
+            <h3>Portfolio Personal</h3>
+            <img src="https://images.unsplash.com/photo-1467232004584-a241de8bcf5d?w=600&h=300&fit=crop&crop=center" alt="Proyecto 4 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Portfolio creativo para artista digital con galería interactiva y animaciones CSS avanzadas.</p>
+            <p><strong>Tecnologías:</strong> HTML5, CSS3, JavaScript, GSAP</p>
+            <p><strong>Duración:</strong> 2 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal5" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal5')">&times;</span>
+            <h3>Marketplace</h3>
+            <img src="https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=300&fit=crop&crop=center" alt="Proyecto 5 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Plataforma de venta entre particulares con sistema de valoraciones, chat integrado y pasarela de pagos.</p>
+            <p><strong>Tecnologías:</strong> Vue.js, Laravel, MySQL</p>
+            <p><strong>Duración:</strong> 8 semanas</p>
+        </div>
+    </div>
+
+    <div id="modal6" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal('modal6')">&times;</span>
+            <h3>App de Delivery</h3>
+            <img src="https://images.unsplash.com/photo-1512941937669-90a1b58e7e9c?w=600&h=300&fit=crop&crop=center" alt="Proyecto 6 completo" style="width:100%; height:300px; object-fit:cover;">
+            <p>Aplicación completa para pedidos de comida con geolocalización, tracking en tiempo real y múltiples métodos de pago.</p>
+            <p><strong>Tecnologías:</strong> React Native, Firebase, Google Maps API</p>
+            <p><strong>Duración:</strong> 10 semanas</p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-main">
+                    <h3><span class="logo-icon">⚡</span> LitumStudio</h3>
+                    <p>Web, Apps & Digital Solutions - Especialistas en desarrollo web, apps móviles y soluciones digitales escalables.</p>
+                    <div class="footer-tech">
+                        <span class="tech-badge">Node.js</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">AWS</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#servicios">APIs REST</a></li>
+                        <li><a href="#servicios">Web Apps</a></li>
+                        <li><a href="#servicios">Bases de Datos</a></li>
+                        <li><a href="#servicios">DevOps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> ruben@desarrollador.es</p>
+                    <p><i class="fab fa-linkedin"></i> linkedin.com/in/ruben-fernandez-dev</p>
+                    <p><i class="fab fa-github"></i> github.com/ruben-fernandez</p>
+                    <div class="availability-badge">
+                        <span class="status-dot"></span>
+                        Disponible para proyectos
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="../index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Portfolio</a></li>
+                        <li><a href="presupuesto.html">Presupuesto</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 LitumStudio - Web, Apps & Digital Solutions</p>
+                    <p class="footer-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        España - Trabajo remoto y presencial
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-float" id="whatsappFloat">
+        <a href="https://wa.me/41772186229?text=Hola%20LitumStudio,%20me%20interesan%20sus%20proyectos" target="_blank" class="whatsapp-float-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-tooltip">Chatea con nosotros</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="../js/galeria.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+</html>

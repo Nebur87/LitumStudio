@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebDesign Pro - Presupuesto</title>
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E💻%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="../css/style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1><i class="fas fa-code"></i> WebDesign Pro</h1>
+                </div>
+                
+                <!-- Botón hamburguesa -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="../index.html" class="nav-link">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="galeria.html" class="nav-link">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="presupuesto.html" class="nav-link active">Presupuesto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="contacto.html" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero -->
+        <section id="hero" class="hero-section">
+            <div class="container">
+                <div class="hero-content">
+                    <h2>Solicitar Presupuesto</h2>
+                    <p>Personaliza tu Proyecto. Pide tu Presupuesto</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Formulario de Presupuesto -->
+        <section id="presupuesto" class="budget-section">
+            <div class="container">
+                <form id="budget-form" class="budget-form">
+                    <!-- Parte 1: Datos de Contacto -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-user"></i> Datos de Contacto</h3>
+                        
+                        <div class="form-group">
+                            <label for="nombre">Nombre *</label>
+                            <input type="text" id="nombre" name="nombre" required maxlength="15">
+                            <span class="error-message" id="nombre-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="apellidos">Apellidos *</label>
+                            <input type="text" id="apellidos" name="apellidos" required maxlength="40">
+                            <span class="error-message" id="apellidos-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="telefono">Teléfono de contacto *</label>
+                            <input type="tel" id="telefono" name="telefono" required maxlength="9">
+                            <span class="error-message" id="telefono-error"></span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Correo electrónico *</label>
+                            <input type="email" id="email" name="email" required>
+                            <span class="error-message" id="email-error"></span>
+                        </div>
+                    </div>
+
+                    <!-- Parte 2: Presupuesto -->
+                    <div class="form-section">
+                        <h3><i class="fas fa-calculator"></i> Configuración del Presupuesto</h3>
+                        
+                        <!-- Selección de Producto -->
+                        <div class="form-group">
+                            <label for="producto">Tipo de Producto *</label>
+                            <select id="producto" name="producto" required>
+                                <option value="">Selecciona un producto</option>
+                                <option value="web-basica" data-price="500">Página Web Básica - 500€</option>
+                                <option value="web-avanzada" data-price="1200">Página Web Avanzada - 1200€</option>
+                                <option value="ecommerce" data-price="2000">Tienda Online - 2000€</option>
+                                <option value="app-movil" data-price="3000">Aplicación Móvil - 3000€</option>
+                            </select>
+                        </div>
+
+                        <!-- Plazo de entrega -->
+                        <div class="form-group">
+                            <label for="plazo">Plazo de entrega (días) *</label>
+                            <input type="number" id="plazo" name="plazo" min="7" max="365" value="30" required>
+                            <small>Descuentos: Más de 60 días: 10% | Más de 90 días: 15%</small>
+                        </div>
+
+                        <!-- Extras -->
+                        <div class="form-group">
+                            <label>Servicios Extra</label>
+                            <div class="extras-container">
+                                <div class="extra-item">
+                                    <input type="checkbox" id="seo" name="extras" value="seo" data-price="200">
+                                    <label for="seo">Optimización SEO (+200€)</label>
+                                </div>
+                                <div class="extra-item">
+                                    <input type="checkbox" id="mantenimiento" name="extras" value="mantenimiento" data-price="150">
+                                    <label for="mantenimiento">Mantenimiento 6 meses (+150€)</label>
+                                </div>
+                                <div class="extra-item">
+                                    <input type="checkbox" id="hosting" name="extras" value="hosting" data-price="100">
+                                    <label for="hosting">Hosting primer año (+100€)</label>
+                                </div>
+                                <div class="extra-item">
+                                    <input type="checkbox" id="dominio" name="extras" value="dominio" data-price="25">
+                                    <label for="dominio">Registro de dominio (+25€)</label>
+                                </div>
+                                <div class="extra-item">
+                                    <input type="checkbox" id="ssl" name="extras" value="ssl" data-price="50">
+                                    <label for="ssl">Certificado SSL (+50€)</label>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Presupuesto Total -->
+                        <div class="form-group budget-summary">
+                            <div class="budget-display">
+                                <h4>Resumen del Presupuesto</h4>
+                                <div class="budget-line">
+                                    <span>Producto base:</span>
+                                    <span id="precio-base">0€</span>
+                                </div>
+                                <div class="budget-line">
+                                    <span>Extras:</span>
+                                    <span id="precio-extras">0€</span>
+                                </div>
+                                <div class="budget-line">
+                                    <span>Descuento por plazo:</span>
+                                    <span id="descuento">0€</span>
+                                </div>
+                                <div class="budget-line total">
+                                    <span><strong>Total:</strong></span>
+                                    <span id="presupuesto-total"><strong>0€</strong></span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Condiciones y envío -->
+                        <div class="form-group">
+                            <div class="checkbox-container">
+                                <input type="checkbox" id="condiciones" name="condiciones" required>
+                                <label for="condiciones">Acepto las <a href="#" target="_blank">condiciones de privacidad</a> *</label>
+                            </div>
+                        </div>
+
+                        <!-- Botones -->
+                        <div class="form-buttons">
+                            <button type="button" id="reset-btn" class="btn-secondary">
+                                <i class="fas fa-undo"></i> Resetear Formulario
+                            </button>
+                            <button type="submit" id="submit-btn" class="btn-primary">
+                                <i class="fas fa-paper-plane"></i> Enviar Presupuesto
+                            </button>
+                        </div>
+                    </div>
+                </form>
+
+                <!-- Mensaje de confirmación -->
+                <div id="confirmation-message" class="confirmation-message" style="display: none;">
+                    <div class="confirmation-content">
+                        <i class="fas fa-check-circle"></i>
+                        <h3>¡Presupuesto Enviado Correctamente!</h3>
+                        <p>Gracias por contactarnos. Hemos recibido tu solicitud de presupuesto y nos pondremos en contacto contigo en las próximas 24 horas.</p>
+                        <p><strong>Resumen de tu solicitud:</strong></p>
+                        <div id="confirmation-details"></div>
+                        <button onclick="hideConfirmation()" class="btn-primary">Cerrar</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>WebDesign Pro</h3>
+                    <p>Tu socio digital para el éxito online.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-map-marker-alt"></i> Calle Falsa 123, Madrid, España</p>
+                    <p><i class="fas fa-phone"></i> +34 900 123 456</p>
+                    <p><i class="fas fa-envelope"></i> info@webdesignpro.es</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Enlaces</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="galeria.html">Galería</a></li>
+                        <li><a href="presupuesto.html">Presupuesto</a></li>
+                        <li><a href="contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <ul>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Términos de Uso</a></li>
+                        <li><a href="#">Aviso Legal</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 WebDesign Pro. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../js/presupuesto.js"></script>
+    <script src="../js/index.js"></script>
+</body>
+</html>

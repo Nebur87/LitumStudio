@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LitumStudio - Web, Apps & Digital Solutions | Full Stack Development</title>
+    <meta name="description" content="LitumStudio - Especialistas en desarrollo web, aplicaciones móviles y soluciones digitales. Node.js, APIs REST y tecnologías modernas.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E⚡%3C/text%3E%3C/svg%3E">
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome para iconos -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header con navegación fija -->
+    <header id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1><span class="logo-icon">⚡</span> LitumStudio <span class="logo-subtitle">Web, Apps & Digital Solutions</span></h1>
+                </div>
+                
+                <!-- Botón hamburguesa -->
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+                
+                <!-- Menú de navegación -->
+                <ul class="nav-menu" id="nav-menu">
+                    <li class="nav-item">
+                        <a href="index.html" class="nav-link active">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="views/galeria.html" class="nav-link">Galería</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="views/presupuesto.html" class="nav-link">Presupuesto</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="views/contacto.html" class="nav-link">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+        <!-- Sección Hero/Bienvenida -->
+        <section id="hero" class="hero-section">
+            <div class="hero-background">
+                <div class="hero-particles"></div>
+            </div>
+            <div class="container">
+                <div class="hero-content">
+                    <div class="hero-badge">💼 Disponible para proyectos</div>
+                    <h1>LitumStudio<br><span class="hero-highlight">Web, Apps & Digital Solutions</span></h1>
+                    <p class="hero-subtitle">Transformamos ideas complejas en aplicaciones web robustas y escalables. Especializados en Node.js, apps móviles y soluciones digitales que impulsan el crecimiento empresarial.</p>
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">50+</span>
+                            <span class="stat-label">Proyectos</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">3+</span>
+                            <span class="stat-label">Años exp.</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">99%</span>
+                            <span class="stat-label">Satisfacción</span>
+                        </div>
+                    </div>
+                    <div class="hero-cta">
+                        <a href="views/contacto.html" class="btn-primary btn-glow">
+                            <i class="fas fa-rocket"></i>
+                            Iniciar Proyecto
+                        </a>
+                        <a href="views/galeria.html" class="btn-secondary btn-ghost">
+                            <i class="fas fa-eye"></i>
+                            Ver Portfolio
+                        </a>
+                    </div>
+                    <div class="hero-tech-stack">
+                        <span class="tech-label">Stack principal:</span>
+                        <div class="tech-icons">
+                            <span class="tech-icon" data-tech="Node.js">🟢</span>
+                            <span class="tech-icon" data-tech="JavaScript">🟨</span>
+                            <span class="tech-icon" data-tech="React">⚛️</span>
+                            <span class="tech-icon" data-tech="MySQL">🐬</span>
+                            <span class="tech-icon" data-tech="Docker">🐳</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Servicios -->
+        <section id="servicios" class="services-section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Servicios de Desarrollo</h2>
+                    <p class="section-subtitle">Soluciones técnicas robustas que escalan con tu negocio</p>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card featured">
+                        <div class="service-icon">
+                            <i class="fab fa-node-js"></i>
+                        </div>
+                        <h3>APIs REST con Node.js</h3>
+                        <p>Desarrollo de APIs escalables, seguras y optimizadas. Microservicios, autenticación JWT, documentación completa y testing automatizado.</p>
+                        <div class="service-tech">
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">Express</span>
+                            <span class="tech-tag">MySQL</span>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-globe"></i>
+                        </div>
+                        <h3>Web Apps Full Stack</h3>
+                        <p>Aplicaciones web completas con React/Vue en frontend y Node.js en backend. Arquitectura moderna, estado global y experiencia fluida.</p>
+                        <div class="service-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Vue.js</span>
+                            <span class="tech-tag">Next.js</span>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-database"></i>
+                        </div>
+                        <h3>Bases de Datos</h3>
+                        <p>Diseño e implementación de bases de datos relacionales y NoSQL. Optimización de queries, migraciones y backup automatizado.</p>
+                        <div class="service-tech">
+                            <span class="tech-tag">PostgreSQL</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">Redis</span>
+                        </div>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>DevOps & Deploy</h3>
+                        <p>Configuración de servidores, CI/CD pipelines, containerización con Docker y despliegue en AWS, DigitalOcean o Azure.</p>
+                        <div class="service-tech">
+                            <span class="tech-tag">Docker</span>
+                            <span class="tech-tag">AWS</span>
+                            <span class="tech-tag">GitHub Actions</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Sobre Mí -->
+        <section id="sobre-mi" class="about-section">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2>Sobre LitumStudio</h2>
+                        <p class="about-intro">Somos especialistas en desarrollo digital con pasión por crear aplicaciones web y móviles que resuelven problemas reales y generan valor empresarial.</p>
+                        <p>Nuestra especialidad es <strong>Node.js</strong>, <strong>React</strong> y el ecosistema JavaScript moderno. Nos enfocamos en escribir código limpio, mantenible y escalable que pueda crecer junto con tu negocio.</p>
+                        <p>Trabajamos con metodologías ágiles, pruebas automatizadas y las mejores prácticas de la industria para entregar software de calidad empresarial.</p>
+                        
+                        <div class="about-highlights">
+                            <div class="highlight-item">
+                                <i class="fas fa-code"></i>
+                                <h4>Código Limpio</h4>
+                                <p>Arquitectura sólida y mantenible</p>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-rocket"></i>
+                                <h4>Performance</h4>
+                                <p>Optimización y escalabilidad</p>
+                            </div>
+                            <div class="highlight-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <h4>Seguridad</h4>
+                                <p>Mejores prácticas de seguridad</p>
+                            </div>
+                        </div>
+
+                        <div class="about-skills">
+                            <h4>Tecnologías principales:</h4>
+                            <div class="skills-grid">
+                                <div class="skill-item">
+                                    <span class="skill-name">Node.js</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 95%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">JavaScript ES6+</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 90%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">React</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 85%"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <span class="skill-name">MySQL</span>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" style="width: 80%"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <div class="profile-card">
+                            <div class="profile-avatar">
+                                <i class="fas fa-user-tie"></i>
+                            </div>
+                            <div class="profile-info">
+                                <h3>LitumStudio Team</h3>
+                                <p>Web, Apps & Digital Solutions</p>
+                                <div class="profile-stats">
+                                    <div class="profile-stat">
+                                        <span class="stat-number">3+</span>
+                                        <span class="stat-label">Años</span>
+                                    </div>
+                                    <div class="profile-stat">
+                                        <span class="stat-number">50+</span>
+                                        <span class="stat-label">Proyectos</span>
+                                    </div>
+                                </div>
+                                <div class="profile-contact">
+                                    <a href="mailto:litumstudio@litum3d.com" class="contact-btn">
+                                        <i class="fas fa-envelope"></i>
+                                        Contactar
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sección Llamada a la Acción -->
+        <section id="cta" class="cta-section">
+            <div class="container">
+                <div class="cta-content">
+                    <h2>¿Listo para llevar tu proyecto al siguiente nivel?</h2>
+                    <p>Trabajemos juntos para crear la solución perfecta para tu negocio</p>
+                    <div class="cta-buttons">
+                        <a href="views/contacto.html" class="btn-primary btn-large">
+                            <i class="fas fa-comments"></i>
+                            Hablemos de tu proyecto
+                        </a>
+                        <a href="views/presupuesto.html" class="btn-secondary btn-large">
+                            <i class="fas fa-calculator"></i>
+                            Solicitar presupuesto
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section footer-main">
+                    <h3><span class="logo-icon">⚡</span> LitumStudio</h3>
+                    <p>Web, Apps & Digital Solutions - Especialistas en desarrollo web, aplicaciones móviles y soluciones digitales escalables.</p>
+                    <div class="footer-tech">
+                        <span class="tech-badge">Node.js</span>
+                        <span class="tech-badge">React</span>
+                        <span class="tech-badge">MySQL</span>
+                        <span class="tech-badge">AWS</span>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Servicios</h3>
+                    <ul>
+                        <li><a href="#servicios">APIs REST</a></li>
+                        <li><a href="#servicios">Web Apps</a></li>
+                        <li><a href="#servicios">Bases de Datos</a></li>
+                        <li><a href="#servicios">DevOps</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> litumstudio@litum3d.com</p>
+                    <p><i class="fab fa-whatsapp"></i> +41 77 218 62 29</p>
+                    <p><i class="fab fa-linkedin"></i> linkedin.com/company/litumstudio</p>
+                    <p><i class="fab fa-github"></i> github.com/litumstudio</p>
+                    <div class="availability-badge">
+                        <span class="status-dot"></span>
+                        Disponible para proyectos
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Navegación</h3>
+                    <ul>
+                        <li><a href="index.html">Inicio</a></li>
+                        <li><a href="views/galeria.html">Portfolio</a></li>
+                        <li><a href="views/presupuesto.html">Presupuesto</a></li>
+                        <li><a href="views/contacto.html">Contacto</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 LitumStudio - Web, Apps & Digital Solutions</p>
+                    <p class="footer-location">
+                        <i class="fas fa-map-marker-alt"></i>
+                        España - Trabajo remoto y presencial
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botón flotante de WhatsApp -->
+    <div class="whatsapp-float" id="whatsappFloat">
+        <a href="https://wa.me/41772186229?text=Hola%20LitumStudio,%20me%20interesa%20conocer%20sus%20servicios%20de%20desarrollo" target="_blank" class="whatsapp-float-btn">
+            <i class="fab fa-whatsapp"></i>
+            <span class="whatsapp-tooltip">Chatea con nosotros</span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script src="js/index.js?v=1.1"></script>
+</body>
+</html>
